@@ -11,6 +11,9 @@
 - ORBIT-004 deterministic market regime classification, evidence scoring, persisted transitions, multi-timeframe summaries and dashboard.
 - Add SQLite migration 0004 and read-only regime APIs.
 
+- ORBIT-003 deterministic quantitative feature and indicator engine, queued feature persistence, read-only APIs and Quantitative Intelligence dashboard.
+- Add SQLite migration 0003 for versioned feature values and rebuild tracking.
+
 ### Added
 
 - Initial audit, architecture decisions, security guidance and milestone plan.

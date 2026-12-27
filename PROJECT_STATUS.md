@@ -20,22 +20,20 @@ Windows scripts provide setup, start, stop, test and on-demand checks. Market in
 
 The ORBIT-002.1 quality gates passed with 16 Rust, 2 Python API, 4 lifecycle and 7 React tests. Windows lifecycle smoke and isolated live Binance, Bybit and Solana ingestion passed. See [ORBIT-002.1](docs/milestones/ORBIT-002.1.md) for results and limitations.
 
+ORBIT-003 passed 21 Rust, 2 Python API, 4 lifecycle and 9 React tests, the production build and Windows smoke. A live persisted EMA was retrieved. See [ORBIT-003](docs/milestones/ORBIT-003.md).
+
+ORBIT-004 passed 25 Rust, 2 Python API, 4 lifecycle and 10 React tests, lint and production build. Windows startup and local health checks passed. A live Bybit BTCUSDT 1h regime and multi-timeframe summary were retrieved. See [ORBIT-004](docs/milestones/ORBIT-004.md).
+
+ORBIT-005 passed 31 Rust, 2 Python API, 4 lifecycle and 12 React tests, lint and production build. Windows smoke passed. See [ORBIT-005](docs/milestones/ORBIT-005.md).
+
+ORBIT-006 passed 42 Rust, 2 Python API, 4 lifecycle and 13 React tests, formatting, Clippy, Ruff, TypeScript, ESLint, production build and Windows smoke checks, and adds isolated, reproducible historical experiments and validation. See [ORBIT-006](docs/milestones/ORBIT-006.md) for verification and limitations.
+
 ## Environment and limitations
 
 Verification used the workspace-local GNU Rust toolchain and MSYS2 linker. REST polling can miss trades and does not reconstruct sequenced books. Solana estimates have no independent RPC verification. Public market endpoints are unauthenticated on loopback. Graphical browser interaction was not tested.
 
-ORBIT-003 passed 21 Rust, 2 Python API, 4 lifecycle and 9 React tests, the production build and Windows smoke. A live persisted EMA was retrieved. See [ORBIT-003](docs/milestones/ORBIT-003.md).
-
 The default services were restored and passed the on-demand local check. Services are not continuously supervised.
-
-ORBIT-005 passed 31 Rust, 2 Python API, 4 lifecycle and 12 React tests, lint and production build. Windows smoke passed. See [ORBIT-005](docs/milestones/ORBIT-005.md).
 
 ## Next action
 
-Review ORBIT-006. Do not begin ORBIT-007 without explicit approval.
-
-ORBIT-004 passed 25 Rust, 2 Python API, 4 lifecycle and 10 React tests, lint and production build. Windows startup and local health checks passed. A live Bybit BTCUSDT 1h regime and multi-timeframe summary were retrieved. See [ORBIT-004](docs/milestones/ORBIT-004.md).
-
-
-
-ORBIT-006 adds isolated, reproducible historical experiments and validation. See [ORBIT-006](docs/milestones/ORBIT-006.md) for verification and limitations.
+Review implemented milestones. Do not begin ORBIT-007 without explicit approval.
