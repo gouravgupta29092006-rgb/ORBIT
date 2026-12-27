@@ -1,0 +1,26 @@
+{
+  "retCode": 0,
+  "retMsg": "OK",
+  "result": {
+    "category": "spot",
+    "list": [
+      {
+        "symbol": "BTCUSDT",
+        "bid1Price": "47810.4",
+        "bid1Size": "0.677115",
+        "ask1Price": "47810.5",
+        "ask1Size": "0.075067",
+        "lastPrice": "47814.5",
+        "prevPrice24h": "47437",
+        "price24hPcnt": "0.0080",
+        "highPrice24h": "47982.1",
+        "lowPrice24h": "46132.3",
+        "turnover24h": "925106662.84274281",
+        "volume24h": "19635.712858",
+        "usdIndexPrice": "47748.320626"
+      }
+    ]
+  },
+  "retExtInfo": {},
+  "time": 1798098312333
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "chainId": "solana",
+    "dexId": "meteora",
+    "url": "https://dexscreener.com/solana/htvjzsfx3yu6buodcjz5vzkuraxmdtrbs3cjaq43ashr",
+    "pairAddress": "HTvjzsfX3yU6BUodCjZ5vZkUrAxMDTrBs3CJaq43ashR",
+    "labels": [
+      "DLMM"
+    ],
+    "baseToken": {
+      "address": "So11111111111111111111111111111111111111112",
+      "name": "Wrapped SOL",
+      "symbol": "SOL"
+    },
+    "quoteToken": {
+      "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "name": "USD Coin",
+      "symbol": "USDC"
+    },
+    "priceNative": "59.6377",
+    "priceUsd": "59.63",
+    "txns": {
+      "m5": {
+        "buys": 69,
+        "sells": 74
+      },
+      "h1": {
+        "buys": 1143,
+        "sells": 1058
+      },
+      "h6": {
+        "buys": 7010,
+        "sells": 5696
+      },
+      "h24": {
+        "buys": 32574,
+        "sells": 27041
+      }
+    },
+    "volume": {
+      "h24": 4142180.58,
+      "h6": 955957.77,
+      "h1": 187494.3,
+      "m5": 15103.27
+    },
+    "priceChange": {
+      "m5": -0.05,
+      "h1": 0.13,
+      "h6": 1.02,
+      "h24": 0.95
+    },
+    "liquidity": {
+      "base": 1416.4841,
+      "quote": 54690,
+      "usd": 139166.72
+    },
+    "pairCreatedAt": 1708122440000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/fcfb87378d3198fe753ca08ba51a5552a84f34cf48cd09d83971aa195bdf00d2?width=800&height=800&quality=95&format=auto",
+      "header": "https://cdn.dexscreener.com/cms/images/7a8b9d77ffff37a36144cdebff51443a7c35bd737e8f327fc03f1121357731dd?width=1500&height=500&quality=95&format=auto",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/So11111111111111111111111111111111111111112?timestamp=1798098300000",
+      "websites": [
+        {
+          "url": "https://solana.com",
+          "label": "Website"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://x.com/solana",
+          "type": "twitter"
+        }
+      ]
+    }
+  }
+]
