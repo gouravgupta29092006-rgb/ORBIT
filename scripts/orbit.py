@@ -233,14 +233,16 @@ def start() -> None:
                 child_env = ENV.copy()
                 if name == "core" and "ORBIT_API_TOKEN" in os.environ:
                     child_env["ORBIT_API_TOKEN"] = os.environ["ORBIT_API_TOKEN"]
+                flags = getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0) | getattr(
+                    subprocess, "CREATE_NO_WINDOW", 0
+                )
                 proc = subprocess.Popen(
                     command,
                     cwd=cwd,
                     env=child_env,
                     stdout=log,
                     stderr=subprocess.STDOUT,
-                    creationflags=subprocess.CREATE_NEW_PROCESS_GROUP
-                    | subprocess.CREATE_NO_WINDOW,
+                    creationflags=flags,
                 )
             birth = process_birth(proc.pid)
             if birth is None:
